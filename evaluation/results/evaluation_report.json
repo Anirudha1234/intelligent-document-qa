@@ -1,0 +1,207 @@
+{
+    "summary": {
+        "total_questions": 15,
+        "average_recall": 0.0,
+        "average_context_precision": 0,
+        "average_retrieval_latency": 0.30033333333333334,
+        "average_generation_latency": 0.0,
+        "average_total_latency": 0.30033333333333334
+    },
+    "results": [
+        {
+            "question": "When was the Reserve Bank of India established and under which Act?",
+            "expected_answer": "The Reserve Bank of India (RBI) was established on April 1, 1935 under the Reserve Bank of India Act, 1934, based on the recommendations of the Hilton Young Commission.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.255,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.255
+        },
+        {
+            "question": "What is the Cheque Truncation System (CTS-2010)?",
+            "expected_answer": "CTS-2010 is a system in which a physical cheque is scanned and its electronic image is sent for collection and payment instead of moving the physical cheque, reducing clearing time, operational costs, and transit risks.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.273,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.273
+        },
+        {
+            "question": "What is a Garnishee Order and what are its two stages?",
+            "expected_answer": "A Garnishee Order is an attachment order issued by a competent court under Section 60 of the Civil Procedure Code at a creditor's request to attach a debtor's funds held by a bank. It is issued in two stages: Order Nisi and Order Absolute.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.279,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.279
+        },
+        {
+            "question": "What is the minimum transaction limit and operating schedule for Real Time Gross Settlement (RTGS)?",
+            "expected_answer": "The minimum transaction value for RTGS is Rs. 2,00,000, and customers can access the facility between 9:00 am and 4:00 pm on weekdays and from 9:00 am to 12:00 noon on Saturdays.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.395,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.395
+        },
+        {
+            "question": "What are Nostro, Vostro, and Loro accounts?",
+            "expected_answer": "A Nostro account ('our account with you') is a foreign currency account maintained by an Indian bank with a bank abroad, a Vostro account ('your account with us') is a rupee account maintained by a foreign bank with an Indian bank, and a Loro account ('their account with you') refers to an account held by one bank on behalf of another third-party bank.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.285,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.285
+        },
+        {
+            "question": "How did the three Presidency Banks evolve into the State Bank of India?",
+            "expected_answer": "The three Presidency Banks—Bank of Bengal (established as Bank of Calcutta in 1806 and renamed in 1809), Bank of Bombay (1840), and Bank of Madras (1843)—were amalgamated in 1921 to form the Imperial Bank of India. After independence, following the All India Rural Credit Survey Committee's recommendation, the Imperial Bank of India was taken over and constituted as the State Bank of India (SBI) in 1955 under the State Bank of India Act, 1955.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.333,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.333
+        },
+        {
+            "question": "Compare the income tax treatment and joint account rules of NRE and NRO accounts for Non-Resident Indians.",
+            "expected_answer": "Interest earned on NRE accounts is exempt from income tax, and NRE accounts can only be opened jointly with other non-resident individuals rather than resident Indians. In contrast, interest earned on NRO accounts is subject to Deduction of Income Tax at Source (TDS), and NRO accounts can be opened jointly with resident Indians.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.324,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.324
+        },
+        {
+            "question": "How does the Reserve Bank of India use Statutory Liquidity Ratio (SLR), Cash Reserve Ratio (CRR), and Repo Rate to regulate liquidity and credit?",
+            "expected_answer": "When the RBI raises SLR (the share of deposits banks must hold in liquid assets like cash, gold, or approved securities) or increases CRR (the cash reserves banks must deposit with the RBI), it reduces lendable funds and absorbs market liquidity. Similarly, increasing the Repo Rate makes borrowing from the RBI costlier for commercial banks, prompting them to raise lending rates and curb credit expansion, while lowering these rates injects liquidity.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.284,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.284
+        },
+        {
+            "question": "How are Non-Performing Assets (NPAs) defined and classified into asset categories by banks in India?",
+            "expected_answer": "A Non-Performing Asset (NPA) is a credit facility where principal and/or interest remains overdue or out of order for more than 90 days. Banks classify loan assets into four categories: Standard Assets (no signs of distress), Substandard Assets (NPA for up to 12 months), Doubtful Assets (remained substandard for more than 12 months), and Loss Assets (loss identified by auditors or RBI inspection but not yet wholly written off).",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.276,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.276
+        },
+        {
+            "question": "How do Hypothecation, Pledge, and Mortgage differ as modes of creating security for bank loans?",
+            "expected_answer": "Under Hypothecation, a floating charge is created on movable property (such as vehicles or inventory) while physical possession stays with the borrower. Under Pledge, movable goods (such as gold or shares) are bailed to the bank, giving the bank physical possession and the right to sell upon default. Under Mortgage, an interest in specific immovable property (such as land or a house) is transferred to the bank as security for a loan.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.372,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.372
+        },
+        {
+            "question": "Following up on Public Provident Fund (PPF) accounts, what happens if a subscriber misses the minimum annual contribution, and what options are available after the 15-year maturity period?",
+            "expected_answer": "If a subscriber fails to contribute the minimum Rs. 500 in any year, the PPF account is deactivated and can be reactivated by paying a penalty of Rs. 50 per inactive year along with Rs. 500 for each inactive year's contribution. Once the 15-year period is completed, the subscriber can either withdraw the entire balance or extend the account in 5-year blocks as many times as desired.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.28,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.28
+        },
+        {
+            "question": "Regarding the Negotiable Instruments Act, 1881, which sections govern the bouncing of cheques and what does the remark 'refer to drawer' signify?",
+            "expected_answer": "Sections 138 to 142 of the Negotiable Instruments Act, 1881 (inserted by the Amendment Act of 1988, effective April 1, 1989) make the dishonouring of cheques a criminal liability punishable by imprisonment and/or fine. In banking practice and legal decisions, returning a cheque with the remark 'refer to drawer' indicates that the cheque was returned for want of sufficient funds in the drawer's account.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.305,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.305
+        },
+        {
+            "question": "In the context of the Banking Ombudsman Scheme, what pre-conditions must a customer fulfill before filing a complaint and what is the maximum compensation limit?",
+            "expected_answer": "Before approaching the Banking Ombudsman, the complainant must first submit a written representation to the bank and either have it rejected, receive an unsatisfactory reply, or receive no reply within one month, and must file the complaint within one year of receiving the bank's reply. Compensation under the scheme is limited to Rs. 10.00 lakhs.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": 0.0,
+                "precision": 0,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.279,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.279
+        },
+        {
+            "question": "What was the repo rate announced by the Reserve Bank of India in October 2025?",
+            "expected_answer": "The uploaded documents do not contain this information.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": null,
+                "precision": null,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.271,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.271
+        },
+        {
+            "question": "What is the procedure for applying for a United States H-1B work visa?",
+            "expected_answer": "The uploaded documents do not contain this information.",
+            "generated_answer": "I could not find any relevant information in your uploaded documents.",
+            "retrieval_metrics": {
+                "recall": null,
+                "precision": null,
+                "retrieved_pages": []
+            },
+            "retrieval_latency_seconds": 0.294,
+            "generation_latency_seconds": 0.0,
+            "total_latency_seconds": 0.294
+        }
+    ]
+}
