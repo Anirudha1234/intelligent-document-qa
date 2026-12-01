@@ -1,12 +1,22 @@
+from functools import lru_cache
 from sentence_transformers import CrossEncoder
 
-reranker = CrossEncoder("cross-encoder/ms-marco-MiniLM-L-6-v2")
+
+@lru_cache(maxsize=1)
+def get_reranker():
+    return CrossEncoder(
+        "cross-encoder/ms-marco-MiniLM-L-6-v2",
+        device="cpu",
+    )
 
 
 def rerank_documents(query: str, documents: list, top_k: int = 10):
+
+    reranker = get_reranker()
+
     pairs = [[query, document.page_content] for document, hybrid_score in documents]
 
-    scores = reranker.predict(pairs)
+    scores = reranker.predict(pairs, batch_size=8)
 
     reranked_documents = sorted(
         zip(documents, scores),
@@ -25,15 +35,5 @@ def rerank_documents(query: str, documents: list, top_k: int = 10):
                 "rerank_score": float(rerank_score),
             }
         )
-
-    # print("\n--- RERANKING RESULTS ---")
-
-    # for (document, hybrid_score), rerank_score in reranked_documents[:15]:
-    #     print(
-    #         f"Chunk: {document.metadata.get('chunk_id')} | "
-    #         f"Page: {document.metadata.get('page_number')} | "
-    #         f"Hybrid: {float(hybrid_score):.4f} | "
-    #         f"Rerank: {float(rerank_score):.4f}"
-    #     )
 
     return results
