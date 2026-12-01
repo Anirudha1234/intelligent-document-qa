@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://intelligent-document-qa.onrender.com',
 })
 
 // Attach JWT automatically to protected API requests
