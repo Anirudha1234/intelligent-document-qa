@@ -330,9 +330,9 @@ Protected endpoints require the access token in the HTTP
 
 <badge>Live application</badge>
 
-- **Frontend URL:** [Add your production frontend URL](https://your-frontend-domain.example)
-- **Backend API URL:** [Add your production backend URL](https://your-backend-domain.example)
-- **API documentation:** [Open production API docs](https://your-backend-domain.example/docs)
+- **Frontend URL:** [https://intelligent-document-qa-ten.vercel.app]
+- **Backend API URL:** [https://intelligent-document-qa.onrender.com]
+- **API documentation:** [https://intelligent-document-qa.onrender.com/docs]
 
 > Replace the example URLs above with your actual deployed URLs after deployment. If the application is not deployed yet, leave these as placeholders until the production services are live.
 
